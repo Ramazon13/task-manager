@@ -1,13 +1,11 @@
 # Менеджер задач
 
-![CI](https://github.com/OWNER/REPO/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/Ramazon13/task-manager/actions/workflows/ci.yml/badge.svg)
 
 REST API для управления проектами и задачами: пользователи, проекты, задачи со статусами,
 приоритетами, дедлайнами, исполнителями и тегами. Итоговый проект курса по Python.
 
 **Стек:** Python 3.12, FastAPI, SQLAlchemy 2, Alembic, PostgreSQL 16, pytest, ruff, GitHub Actions, Render.
-
-> Замените `OWNER/REPO` в бейдже выше на путь к вашему репозиторию на GitHub.
 
 ## Быстрый старт
 
@@ -131,7 +129,7 @@ pytest -q
 
 ## CI/CD
 
-[![CI](https://github.com/OWNER/REPO/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/REPO/actions/workflows/ci.yml)
+[![CI](https://github.com/Ramazon13/task-manager/actions/workflows/ci.yml/badge.svg)](https://github.com/Ramazon13/task-manager/actions/workflows/ci.yml)
 
 - **CI** (`.github/workflows/ci.yml`) запускается при каждом `push` и `pull request`:
   установка зависимостей → линтер `ruff` → развёртывание схемы на чистой БД PostgreSQL
